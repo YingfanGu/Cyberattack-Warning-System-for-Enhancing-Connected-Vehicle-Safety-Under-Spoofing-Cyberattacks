@@ -1,18 +1,4 @@
-# CACA — Research codebase (refactored for upload)
-
-This repository contains code used for research experiments (traffic/vehicle trajectory analysis and forecasting). The original codebase consisted of many scripts; this repository has been reorganized for clarity and reuse.
-
-What I changed
-
-Quick start
-1. Create a virtual environment and install dependencies:
-
-```bash
-python -m venv .venv
-.\.venv\Scripts\activate
-pip install -r requirements.txt
-```
- # CACA — A Cyberattack/Traffic Forecasting Research Codebase
+# A Cyberattack Warning System for Enhancing Connected Vehicle Safety Under Spoofing Cyberattacks: A Generative-Based Human-in-the-Loop Trajectory Prediction Approach
 
 This repository contains the research code used for experiments on traffic/vehicle trajectory analysis and forecasting. The project has been lightly refactored to make core utilities reusable and easier to run while keeping the original experiment scripts for reference.
 
