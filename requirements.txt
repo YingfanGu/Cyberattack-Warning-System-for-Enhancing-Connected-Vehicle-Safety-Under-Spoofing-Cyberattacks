@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+adjustText
+
+# Testing / CI
+pytest
+black
+flake8
